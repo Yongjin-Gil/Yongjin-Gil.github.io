@@ -1,2 +1,3 @@
-# YJkil.github.io
-Yongjin’s Lab · Bioinformatics &amp; AI
+# Yongjin-Gil.github.io
+
+[Yongjin’s Lab](https://yongjin-gil.github.io/) · Bioinformatics & AI
