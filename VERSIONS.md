@@ -4,6 +4,7 @@
 
 | 버전 | 고정된 소스 | 변경 내용 |
 | --- | --- | --- |
+| 8-7.1 | [국문 HTML](index.html) · [영문 HTML](en/index.html) | 검토본 · 소개 및 자격증 여백, 초록 원문, SSAFY, 연구 출처와 고찰, 팀 시연과 인사평가 기획 예시, 연구 관심사, 영문 표현 수정 |
 | 8-7 | [국문 HTML](https://github.com/Yongjin-Gil/Yongjin-Gil.github.io/blob/d6c58b1035340a50d999d7e2e4cabedda96fe45e/index.html) · [영문 HTML](https://github.com/Yongjin-Gil/Yongjin-Gil.github.io/blob/d6c58b1035340a50d999d7e2e4cabedda96fe45e/en/index.html) · [전체 소스](https://github.com/Yongjin-Gil/Yongjin-Gil.github.io/tree/d6c58b1035340a50d999d7e2e4cabedda96fe45e) | 모바일 탐색, 소품 표시, 사원증 사진 통일, 언어별 URL, 리소스 분리, 검색·공유 메타데이터, 75초 영상 |
 | 8-4D-2 | [작업 기준본](https://github.com/Yongjin-Gil/Yongjin-Gil.github.io/tree/5720efd178b3b85a7c5a6c7895630bbc611e626e) | 여섯 개발 프로젝트와 초기 51초 메이킹 필름. 중간 작업본 |
 | 8-7 직전 | [국문 HTML](https://github.com/Yongjin-Gil/Yongjin-Gil.github.io/blob/5565406d4f90d5525fd7bfd9cf6b3cb55d3ae31c/index.html) · [전체 소스](https://github.com/Yongjin-Gil/Yongjin-Gil.github.io/tree/5565406d4f90d5525fd7bfd9cf6b3cb55d3ae31c) | 이전 공개 홈페이지. 복원 기준점 |
@@ -18,3 +19,9 @@
 ## 배포 검수
 
 홈, 영문, 프로젝트 직접 링크, 주야간 전환, 논문 그림, 영상과 음원을 확인한다. 모바일에서는 소품 버튼과 패널 닫기, 언어 전환 후 새로고침도 확인한다.
+
+
+### 8-7.1 자료 출처
+
+- [Seven Days Away 팀 쇼케이스](https://github.com/leetin234/seven-days-away-showcase) · [시연 원본](https://github.com/leetin234/portfolio/blob/main/media/sda.mp4)과 장면 3컷. 개인 담당 작업은 Day 3 조식당 그래픽과 UI로 구분했습니다.
+- 첫 출근 연구소의 배점과 피드백은 기획안 초안에 수록된 예시입니다.

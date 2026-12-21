@@ -1083,3 +1083,39 @@ html[lang="en"] #room.showPins>#about.hit::after{left:14%}
  #labPanel,#workReader,#studyReader,#thesisReader{max-height:98dvh;height:98dvh}
  #labPanel header,#labPanel footer{padding-block:4px}
 }
+
+#labPanel[open]:is(.profile,.credentials){height:fit-content!important;min-height:0!important;max-height:94dvh}
+#labPanel:is(.profile,.credentials) #sheetContent{flex:0 0 auto;padding-bottom:12px}
+#labPanel.profile #identity{row-gap:5px;align-items:start;padding-bottom:5px}
+#labPanel.profile #identity .yl-contact{align-self:start;gap:2px 9px;line-height:1.4;margin:0;padding:0}
+#labPanel.profile #identity #portrait{max-height:149px;width:auto;max-width:28vw;object-fit:cover;align-self:center}
+#labPanel.profile #specialty{margin-block:3px 0}
+#labPanel #credentialsList section+section{margin-top:10px}
+#labPanel #credentialsList .result{padding:2px 0;gap:2px 10px;align-items:baseline}
+#labPanel #credentialsList li{padding:6px 0}
+#labPanel #credentialsList h2#languageTitle{margin:0 0 3px}
+#training .detail-body strong{display:block;color:var(--accent);margin:14px 0 3px}
+#training .detail-body p{margin:0 0 10px}
+#training a,#workReader .ref9,#workReader .demo9 a{display:block;color:var(--accent);font:500 14px/1.55 var(--family);text-underline-offset:3px;margin:10px 0;overflow-wrap:anywhere}
+#workReader .review9{border-block:1px solid var(--rail);padding:2px 0 16px;margin:24px 0}
+.review9 dl>div{display:flex;justify-content:space-between;border-bottom:1px solid var(--rule);padding:7px 0;font:500 15px/1.45 var(--family)}
+.review9 dl>div:last-child,.review9 summary{color:var(--accent);font-weight:700}
+.review9 dd{margin:0;white-space:nowrap}
+.review9 summary{cursor:pointer}
+#workReader .demo9 video{width:100%;aspect-ratio:16/9;background:#141820;border-radius:10px;display:block}
+.demo9>div{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
+.demo9 button{font:500 13px/1.4 var(--family);color:var(--ink);min-width:0}
+.demo9 img{display:block;width:100%;border-radius:5px;margin-bottom:5px}
+.demo9 button:hover img{outline:2px solid var(--accent)}
+#labPanel .ri9{display:block;font:400 14px/1.55 var(--family);margin-top:7px;color:var(--sub);white-space:normal;word-break:keep-all;overflow-wrap:anywhere}
+#labPanel .ri-card{height:auto;max-height:none}
+#workReader .ri-story h3{line-height:1.5}
+#thesisReader .lang85{margin-left:auto;flex:none}
+@media(max-width:700px){
+ #labPanel.profile #identity #portrait{width:70px;max-height:98px}
+ #labPanel.profile #identity{align-items:center}
+ #thesisReader .reader-modes button{flex:1 1 auto;min-width:0;font-size:12px;padding:5px 4px;line-height:1.22}
+ #thesisReader .reader-modes{flex:1 0 100%;min-width:0}
+ #thesisReader #readerTitle{flex:1;min-width:0}
+}
+@container(max-width:450px){#labPanel.profile #identity #portrait{width:70px;max-height:98px}}
