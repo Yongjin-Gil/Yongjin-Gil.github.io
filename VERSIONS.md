@@ -4,6 +4,7 @@
 
 | 버전 | 고정된 소스 | 변경 내용 |
 | --- | --- | --- |
+| 8-7.1b | [국문 HTML](index.html) · [영문 HTML](en/index.html) | About Me와 Credentials 여백 절반 복원 |
 | 8-7.1 | [국문 HTML](index.html) · [영문 HTML](en/index.html) | 검토본 · 소개 및 자격증 여백, 초록 원문, SSAFY, 연구 출처와 고찰, 팀 시연과 인사평가 기획 예시, 연구 관심사, 영문 표현 수정 |
 | 8-7 | [국문 HTML](https://github.com/Yongjin-Gil/Yongjin-Gil.github.io/blob/d6c58b1035340a50d999d7e2e4cabedda96fe45e/index.html) · [영문 HTML](https://github.com/Yongjin-Gil/Yongjin-Gil.github.io/blob/d6c58b1035340a50d999d7e2e4cabedda96fe45e/en/index.html) · [전체 소스](https://github.com/Yongjin-Gil/Yongjin-Gil.github.io/tree/d6c58b1035340a50d999d7e2e4cabedda96fe45e) | 모바일 탐색, 소품 표시, 사원증 사진 통일, 언어별 URL, 리소스 분리, 검색·공유 메타데이터, 75초 영상 |
 | 8-4D-2 | [작업 기준본](https://github.com/Yongjin-Gil/Yongjin-Gil.github.io/tree/5720efd178b3b85a7c5a6c7895630bbc611e626e) | 여섯 개발 프로젝트와 초기 51초 메이킹 필름. 중간 작업본 |
@@ -25,3 +26,4 @@
 
 - [Seven Days Away 팀 쇼케이스](https://github.com/leetin234/seven-days-away-showcase) · [시연 원본](https://github.com/leetin234/portfolio/blob/main/media/sda.mp4)과 장면 3컷. 개인 담당 작업은 Day 3 조식당 그래픽과 UI로 구분했습니다.
 - 첫 출근 연구소의 배점과 피드백은 기획안 초안에 수록된 예시입니다.
+
