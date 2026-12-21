@@ -1,10 +1,10 @@
 # Yongjin’s Lab
 
-[Website](https://yongjin-gil.github.io/) · [Making film · 75 seconds](https://yongjin-gil.github.io/docs/making.mp4) · [한국어](README.md) · [Preview source](https://github.com/Yongjin-Gil/Yongjin-Gil.github.io/tree/portfolio/lab-8-7)
+[Website](https://yongjin-gil.github.io/) · [Making film · 75 seconds](https://yongjin-gil.github.io/docs/making.mp4) · [한국어](README.md) · [8-7 source](https://github.com/Yongjin-Gil/Yongjin-Gil.github.io/tree/portfolio/lab-8-7)
 
 ![A sunlit workspace with a bookshelf, a monitor and a sleeping cat](docs/day.jpg)
 
-Where would I put my papers? On the bookshelf. That simple choice shaped the rest of this portfolio. Pick up my ID badge to meet me, or open the monitor to explore what I’ve built. The screens here show the 8-7 preview and may differ from the live site.
+Where would I put my papers? On the bookshelf. That simple choice shaped the rest of this portfolio. Pick up my ID badge to meet me, or open the monitor to explore what I’ve built. [Release history](VERSIONS.md) · [English website](https://yongjin-gil.github.io/en/)
 
 ## Reading the evidence
 

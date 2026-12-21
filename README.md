@@ -2,7 +2,7 @@
 
 **생명정보학 연구와 직접 만든 소프트웨어를 한 방에 담았습니다.**
 
-[홈페이지](https://yongjin-gil.github.io/)　·　[메이킹 필름 75초](https://yongjin-gil.github.io/docs/making.mp4)　·　[English](README.en.md)　·　[개선판 소스](https://github.com/Yongjin-Gil/Yongjin-Gil.github.io/tree/portfolio/lab-8-7)
+[홈페이지](https://yongjin-gil.github.io/)　·　[메이킹 필름 75초](https://yongjin-gil.github.io/docs/making.mp4)　·　[English](README.en.md)　·　[8-7 소스](https://github.com/Yongjin-Gil/Yongjin-Gil.github.io/tree/portfolio/lab-8-7)
 
 [![햇살이 비치는 용진의 연구실과 책상, 창가의 고양이](docs/day.jpg)](https://yongjin-gil.github.io/)
 
@@ -10,7 +10,7 @@
 
 제가 쓴 논문을 어디에 두면 좋을까 생각하다가 책장이 떠올랐습니다. 사원증을 누르면 제가 누구인지, 모니터를 누르면 무엇을 만들었는지 알 수 있게 했습니다. 연구실을 둘러보며 방문자가 관심 있는 이야기부터 읽을 수 있는 개인 포트폴리오입니다.
 
-이 문서의 시연은 **8-7 개선판**을 기준으로 합니다. 공개 홈페이지의 화면과 다를 수 있습니다.
+[배포 이력과 버전별 소스](VERSIONS.md) · [영문 홈페이지](https://yongjin-gil.github.io/en/) · [개발 프로젝트 바로가기](https://yongjin-gil.github.io/#/projects/development)
 
 ## 연구자로서 발견한 것
 
