@@ -4,6 +4,7 @@
 
 | 버전 | 고정된 소스 | 변경 내용 |
 | --- | --- | --- |
+| 8-7.1c | 연구 프로젝트 | 후보 인핸서와 상하위 조절 관계 탐색 목적 명시, APA 7판 참고문헌 |
 | 8-7.1b | [국문 HTML](index.html) · [영문 HTML](en/index.html) | About Me와 Credentials 여백 절반 복원 |
 | 8-7.1 | [국문 HTML](index.html) · [영문 HTML](en/index.html) | 검토본 · 소개 및 자격증 여백, 초록 원문, SSAFY, 연구 출처와 고찰, 팀 시연과 인사평가 기획 예시, 연구 관심사, 영문 표현 수정 |
 | 8-7 | [국문 HTML](https://github.com/Yongjin-Gil/Yongjin-Gil.github.io/blob/d6c58b1035340a50d999d7e2e4cabedda96fe45e/index.html) · [영문 HTML](https://github.com/Yongjin-Gil/Yongjin-Gil.github.io/blob/d6c58b1035340a50d999d7e2e4cabedda96fe45e/en/index.html) · [전체 소스](https://github.com/Yongjin-Gil/Yongjin-Gil.github.io/tree/d6c58b1035340a50d999d7e2e4cabedda96fe45e) | 모바일 탐색, 소품 표시, 사원증 사진 통일, 언어별 URL, 리소스 분리, 검색·공유 메타데이터, 75초 영상 |
